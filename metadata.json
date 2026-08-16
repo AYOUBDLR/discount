@@ -1,0 +1,6 @@
+{
+  "name": "Discount Code Reward Portal",
+  "description": "Claim verified discount codes, promotional vouchers, and reward deals with instant unlocking and real-time validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
